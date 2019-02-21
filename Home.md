@@ -4,4 +4,6 @@ This page contains the documentation for the Bulk RNA-Seq pipeline.
 
 * [NIH seq pipelines](https://docs.gdc.cancer.gov/Data/Introduction/). A detailed set of pipelines used by NIH.
 
+* [MultiQC](https://multiqc.info/docs/). Give summary plots and visualizations of quality measures for sequences.
+
  
