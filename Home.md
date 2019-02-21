@@ -4,6 +4,8 @@ This page contains the documentation for the Bulk RNA-Seq pipeline.
 
 * [NIH seq pipelines](https://docs.gdc.cancer.gov/Data/Introduction/). A detailed set of pipelines used by NIH.
 
-* [MultiQC](https://multiqc.info/docs/). Give summary plots and visualizations of quality measures for sequences.
+* [FastQC](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/). Very powerful tool Generates reports for sequences quality.  
+
+* [MultiQC](https://multiqc.info/docs/). Give summary plots and visualizations of quality measures for sequences coming from quality reports.
 
  
