@@ -8,4 +8,6 @@ This page contains the documentation for the Bulk RNA-Seq pipeline.
 
 * [MultiQC](https://multiqc.info/docs/). Give summary plots and visualizations of quality measures for sequences coming from quality reports.
 
+* [Reference genomes](http://www.ensembl.org/info/data/ftp/index.html). Ensembl list of genome references.
+
  
