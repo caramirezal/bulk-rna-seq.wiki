@@ -1,0 +1,1 @@
+* [Error when installing Multiqc](https://github.com/googlesamples/assistant-sdk-python/issues/236). The following message raises "Could not install packages due to an EnvironmentError: [Errno 13] Permission denied:" after using ´pip install multiqc´.
