@@ -13,3 +13,5 @@ Where reports/FastQC/ represents the path where the FastQC reports are stored.
 `source ./env/bin/activate`
 `python -m pip install multiqc`
 
+In this [thread](http://seqanswers.com/forums/showthread.php?t=24040), normal levels of percentage duplications in RNA Seq runs are discussed. 
+
