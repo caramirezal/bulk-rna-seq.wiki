@@ -1,5 +1,15 @@
 ## Quality control check
 
+### FastQC
+
+Set up FastQC directory and run the process by typing commands similar to the following (changing some paths to your locals).
+
+`export PATH=$PATH:sc/FastQC/`
+
+`fastqc data/*.fq.gz --threads 10 -o data`
+
+The parameters --threads and -o instructs the program the number of core threads to be used and the name of the directory where the output files are going to be stored, respectively.
+
 ### MultiQC 
 
 Inside the python environment where MultiQC is installed type the following command:
@@ -8,10 +18,24 @@ Inside the python environment where MultiQC is installed type the following comm
 
 Where reports/FastQC/ represents the path where the FastQC reports are stored.
 
-**NOTE:** During MultiQC installation using pip: `pip install multiqc` the following message raises "Could not install packages due to an EnvironmentError: [Errno 13] Permission denied:". To solve it, you most set a python environment as described [here](https://github.com/googlesamples/assistant-sdk-python/issues/236).
+**NOTE:** During MultiQC installation using pip: `pip install multiqc` the following message raises "Could not install packages due to an EnvironmentError: [Errno 13] Permission denied:". To solve it, you must set a python environment as described [here](https://github.com/googlesamples/assistant-sdk-python/issues/236).
 
 `source ./env/bin/activate`
 `python -m pip install multiqc`
 
 In this [thread](http://seqanswers.com/forums/showthread.php?t=24040), normal levels of percentage duplications in RNA Seq runs are discussed. 
+
+***
+
+### Trim_galore
+
+In order to run trim_galore you must first to set cutadapt in the current environment using the following command:
+
+`export PATH=$PATH:~/.local/bin/cutadapt`
+
+The next command is an example of how to run trim_galore to trim illumina universal sequences with a quality score equal or below to 26 in phred scale.
+ 
+`trim_galore "A10A_S16_L004_R1_001.fastq.gz" "A10A_L004-ds.f29a13388bd448af8535b30f9ea0d928/A10A_S16_L004_R2_001.fastq.gz" --illumina --quality 26  --paired --output_dir data/ --path_to_cutadapt ~/.local/bin/cutadapt`
+
+This process may take one hour so check out (this)[https://www.biostars.org/p/216905/] forum thread to see how to parallelize the process.
 
