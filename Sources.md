@@ -5,3 +5,5 @@
 * [Read Trimming](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0085024). Paper on the effects of reads trimming in NGS analysis.
 
 * [HISAT protocol](https://www.nature.com/articles/nprot.2016.095). Description of HISAT aligner successor of tophat2 method.
+
+* [Gene annotation](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4339237/). This paper discuss the differences in the results of RNAseq quantification by changing the selection of annotation gene models from UCSC, RefSeq, and Ensembl.
