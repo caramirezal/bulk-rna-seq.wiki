@@ -1,4 +1,4 @@
-## Quality control check
+## Sequences quality assessment
 
 ### FastQC
 
@@ -27,6 +27,8 @@ In this [thread](http://seqanswers.com/forums/showthread.php?t=24040), normal le
 
 ***
 
+## Quality control
+
 ### Trim_galore
 
 In order to run trim_galore you must first to set cutadapt in the current environment using the following command:
@@ -38,4 +40,12 @@ The next command is an example of how to run trim_galore to trim illumina univer
 `trim_galore "A10A_S16_L004_R1_001.fastq.gz" "A10A_L004-ds.f29a13388bd448af8535b30f9ea0d928/A10A_S16_L004_R2_001.fastq.gz" --illumina --quality 26  --paired --output_dir data/ --path_to_cutadapt ~/.local/bin/cutadapt`
 
 This process may take one hour so check out [this](https://www.biostars.org/p/216905/) forum thread to see how to parallelize the process.
+
+***
+
+## Alignment
+
+### HISAT2
+
+Installation issues can arise by using the installation given by HISAT manual in MAC. Therefore, to solve this bioconda installation can solve this problem. [Here](https://anaconda.org/bioconda/hisat2), instructions for HISAT2 installation with conda are providen.
 
