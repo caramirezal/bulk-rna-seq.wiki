@@ -10,4 +10,6 @@ This page contains the documentation for the Bulk RNA-Seq pipeline.
 
 * [Reference genomes](http://www.ensembl.org/info/data/ftp/index.html). Ensembl list of genome references.
 
+* [Salmon](https://salmon.readthedocs.io/en/latest/salmon.html#quantifying-in-alignment-based-mode). A tool for alignment and quantification of RNA sequence reads [Here](https://combine-lab.github.io/salmon/getting_started/), you can find a very good introduction to the salmon implementation.
+
  
