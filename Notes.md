@@ -49,7 +49,7 @@ This process may take one hour so check out [this](https://www.biostars.org/p/21
 
 Installation issues can arise by using the installation given by HISAT manual in MAC. Bioconda installation can solve this problem. [Here](https://anaconda.org/bioconda/hisat2), instructions for HISAT2 installation with conda are available.
 
-The reference genome downloaded from Ensembl ("Homo_sapiens.GRCh38.cdna.all.fa.gz") needs to be needs to be decompress to be used in combination with HISAT2.
+The reference genome downloaded from Ensembl ("Homo_sapiens.GRCh38.cdna.all.fa.gz") needs to be needs to be decompressed to be used in combination with HISAT2.
 
 
 
