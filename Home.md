@@ -12,4 +12,6 @@ This page contains the documentation for the Bulk RNA-Seq pipeline.
 
 * [Salmon](https://salmon.readthedocs.io/en/latest/salmon.html#quantifying-in-alignment-based-mode). A tool for alignment and quantification of RNA sequence reads. [Here](https://combine-lab.github.io/salmon/getting_started/), you can find a very good introduction to the salmon implementation.
 
- 
+* [Stringtie](http://ccb.jhu.edu/software/stringtie/index.shtml?t=manual). Tool for transcript merging and quantification. Needs to be used in combination with HISAT.
+
+ * [Samtools](http://www.htslib.org/doc/samtools.html). Samtools is a software to manipulate and transform bam/sam files. It can be downloaded from sourceforgenet in [this](https://sourceforge.net/projects/samtools/files/samtools/1.9/) link.
