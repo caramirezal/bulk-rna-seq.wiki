@@ -7,3 +7,5 @@
 * [HISAT protocol](https://www.nature.com/articles/nprot.2016.095). Description of HISAT aligner successor of tophat2 method.
 
 * [Gene annotation](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4339237/). This paper discuss the differences in the results of RNAseq quantification by changing the selection of annotation gene models from UCSC, RefSeq, and Ensembl.
+
+* [Ballgown tutorial](https://digibio.blogspot.com/2017/10/rnaseq-ballgown-analysis.html). Very good tutorial on how to use Ballgown functions by Suresh DIGIBIO. 
