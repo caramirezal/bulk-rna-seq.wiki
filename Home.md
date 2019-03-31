@@ -15,3 +15,5 @@ This page contains the documentation for the Bulk RNA-Seq pipeline.
 * [Stringtie](http://ccb.jhu.edu/software/stringtie/index.shtml?t=manual). Tool for transcript merging and quantification. Needs to be used in combination with HISAT.
 
  * [Samtools](http://www.htslib.org/doc/samtools.html). Samtools is a software to manipulate and transform bam/sam files. It can be downloaded from sourceforgenet in [this](https://sourceforge.net/projects/samtools/files/samtools/1.9/) link.
+
+ ![figure](figures/RNAseq_pipeline_fig.png)
