@@ -16,4 +16,4 @@ This page contains the documentation for the Bulk RNA-Seq pipeline.
 
  * [Samtools](http://www.htslib.org/doc/samtools.html). Samtools is a software to manipulate and transform bam/sam files. It can be downloaded from sourceforgenet in [this](https://sourceforge.net/projects/samtools/files/samtools/1.9/) link.
 
- ![figure](figures/RNAseq_pipeline_fig.png)
+ ![figure](https://github.com/caramirezal/bulk-rna-seq/blob/master/figures/RNAseq_pipeline_fig.png?raw=true) 
