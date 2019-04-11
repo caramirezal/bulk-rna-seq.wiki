@@ -52,5 +52,13 @@ Installation issues can arise by using the installation given by HISAT manual in
 
 The reference genome downloaded from Ensembl ("Homo_sapiens.GRCh38.cdna.all.fa.gz") needs to be needs to be decompressed to be used in combination with HISAT2.
 
+## Assesing ribosomal sequences
+
+* [Prealignment](https://plastid.readthedocs.io/en/latest/examples/a2_sample_processing.html#prealignment-against-rrna). A simple method to asses multiple types of contamination using simple alignment. 
+
+* [Ribosomal unit](https://www.ncbi.nlm.nih.gov/nuccore/U13369.1?report=fasta&log$=seqview&format=text). Link to download ribosomal unit sequences.
+
+* [Mitochondria genome](https://www.ncbi.nlm.nih.gov/nuccore/NC_012920.1?report=fasta&log$=seqview&format=text). Link to mitochondrial genome sequences.
+
 
 
