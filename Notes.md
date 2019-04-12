@@ -60,5 +60,6 @@ The reference genome downloaded from Ensembl ("Homo_sapiens.GRCh38.cdna.all.fa.g
 
 * [Mitochondria genome](https://www.ncbi.nlm.nih.gov/nuccore/NC_012920.1?report=fasta&log$=seqview&format=text). Link to mitochondrial genome sequences.
 
+* [Non coding RNA](https://www.ensembl.org/info/genome/genebuild/ncrna.html). Information about non-coding RNA sequences in Ensembl data base.
 
 
