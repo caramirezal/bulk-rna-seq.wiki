@@ -6,7 +6,7 @@ This page contains the documentation for the Bulk RNA-Seq pipeline. We are curre
 
 ## Next Generation Sequence software
 
-* [STAR](https://github.com/alexdobin/STAR). Repository of STAR aligner.
+* [STAR](https://github.com/alexdobin/STAR). Repository of STAR aligner. Found the description of the protocol [here](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4631051/).
 
 * [NIH seq pipelines](https://docs.gdc.cancer.gov/Data/Introduction/). A detailed set of pipelines used by NIH.
 
