@@ -24,6 +24,8 @@ This page contains the documentation for the Bulk RNA-Seq pipeline. We are curre
 
  * [RSeQC](http://rseqc.sourceforge.net/#download-rseqc). A library package that implements many quality checks for sequencing data.
 
+* [Bed files source](https://sourceforge.net/projects/rseqc/files/BED/Human_Homo_sapiens/). Bed reference files for quality check and visualization of sequence alignments. 
+
 ## Lectures about NGS technologies
 
 * [In Situ RNA Seq](https://www.sciencemag.org/features/2019/02/shotgunning-messenger-single-cell-rna-sequencing?_ga=2.22760955.1989941976.1551112591-1123260487.1551112591). A review of new single cell RNA NGS technologies like  In Situ Veritas sequencing.
