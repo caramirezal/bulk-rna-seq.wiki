@@ -22,6 +22,8 @@ This page contains the documentation for the Bulk RNA-Seq pipeline. We are curre
 
  * [Samtools](http://www.htslib.org/doc/samtools.html). Samtools is a software to manipulate and transform bam/sam files. It can be downloaded from sourceforgenet in [this](https://sourceforge.net/projects/samtools/files/samtools/1.9/) link.
 
+ * [RSeQC](http://rseqc.sourceforge.net/#download-rseqc). A library package that implements many quality checks for sequencing data.
+
 ## Lectures about NGS technologies
 
 * [In Situ RNA Seq](https://www.sciencemag.org/features/2019/02/shotgunning-messenger-single-cell-rna-sequencing?_ga=2.22760955.1989941976.1551112591-1123260487.1551112591). A review of new single cell RNA NGS technologies like  In Situ Veritas sequencing.
