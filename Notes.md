@@ -52,6 +52,20 @@ Installation issues can arise by using the installation given by HISAT manual in
 
 The reference genome downloaded from Ensembl ("Homo_sapiens.GRCh38.cdna.all.fa.gz") needs to be needs to be decompressed to be used in combination with HISAT2.
 
+## Alignment QC
+
+When performing gene_coverage.py module from RSeQC package of aligned and sorted bam an error arise telling no signal can be extracted from bam files. This is caused by no matching between alignments and bed files and can be fixed removing the first chromosome annotation field as follows:
+
+`sed "s/^chr//" data/bed/hg38.HouseKeepingGenes.bed > data/bed/hg38.HouseKeepingGenes.nc.bed`
+
+In addition R can present an issue with LC_ALL encoding. Check the encoding using the command `locale`. Then, you can fix this issue by using:
+
+`export LANG=en_US.UTF-8`
+
+`export LANG=en_US.UTF-8` 
+
+`export LC_ALL=en_US.UTF-8`
+
 ## Assesing ribosomal sequences
 
 * [Prealignment](https://plastid.readthedocs.io/en/latest/examples/a2_sample_processing.html#prealignment-against-rrna). A simple method to asses multiple types of contamination using simple alignment. 
